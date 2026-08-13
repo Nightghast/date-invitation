@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will you go on a date with me?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card" id="card-1">
+    <p class="sub">Step 1 of 3</p>
+    <h1>Will you go on a date with me?</h1>
+    <p class="sub">Take your time. Choose carefully. There is definitely a right answer.</p>
+
+    <div class="button-zone" id="buttonZone">
+      <div class="yes-wrap">
+        <button type="button" id="yesBtn">Yes</button>
+      </div>
+      <div class="no-wrap" id="noWrap">
+        <button type="button" id="noBtn">No</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-2" id="card-2" style="display:none;">
+    <button type="button" class="back-btn" id="backTo1">← Back</button>
+    <p class="sub">Step 2 of 3</p>
+    <h1>Pick a day &amp; time</h1>
+    <p class="sub">You said yes (definitely not against your own will 😏), so now it's time to pick when we're doing this!</p>
+
+    <div class="date-picker">
+      <label for="dateInput">Date</label>
+      <input type="date" id="dateInput" min="">
+    </div>
+
+    <div class="time-slots" id="timeSlots">
+      <p class="slots-hint">Pick a date first</p>
+    </div>
+
+    <button type="button" id="confirmBtn" disabled>Confirm</button>
+  </div>
+
+  <div class="card-3" id="card-3" style="display:none;">
+    <button type="button" class="back-btn" id="backTo2">← Back</button>
+    <p class="sub">Step 3 of 3</p>
+    <h1>What are we doing?</h1>
+
+    <div class="event" id="event">
+      <button type="button" class="event-btn" data-event="Food &amp; Drinks">Food &amp; Drinks</button>
+      <button type="button" class="event-btn" data-event="Escape Room">Escape Room</button>
+      <button type="button" class="event-btn" data-event="Coffee">Coffee</button>
+      <button type="button" class="event-btn" data-event="Movie">Movie</button>
+      <button type="button" class="event-btn" data-event="Running">Running</button>
+      <button type="button" class="event-btn" data-event="Picnic">Picnic</button>
+    </div>
+
+    <button type="button" id="confirmBtn2" disabled>Confirm</button>
+  </div>
+
+  <div class="card-4" id="card-4" style="display:none;">
+    <button type="button" class="back-btn" id="backTo3">← Back</button>
+    <div class="message-box">
+      <p>I'm surpirsed you said YES. Be ready by <span id="chosenTime"></span>. I'm coming to get you.</p>
+    </div>
+
+    <button type="button" id="acceptBtn">Lock in!</button>
+
+    <div class="result" id="result4">
+      <div class="hearts">🌹</div>
+      <p id="summaryText"></p>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
